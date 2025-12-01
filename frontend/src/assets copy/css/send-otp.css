@@ -1,0 +1,17 @@
+#send-otp {
+    background-image: url("../images/image.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    font-family: "Poppins", sans-serif;
+}
+
+#send-otp-card {
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    border-radius: 10px;
+    max-width: 350px;
+    width: 100%;
+}
